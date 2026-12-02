@@ -1,0 +1,389 @@
+%PDF-1.4
+%PDF slide deck
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [6 0 R 8 0 R 10 0 R 12 0 R 14 0 R 16 0 R 18 0 R 20 0 R] /Count 8 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Length 1649 >>
+stream
+0.11 0.19 0.31 rg 0 0 960 540 re f
+0.14 0.25 0.39 rg 640 0 320 540 re f
+0.38 0.59 0.69 RG 2 w 712 418 m 824 445 l S
+0.38 0.59 0.69 RG 2 w 712 418 m 762 316 l S
+0.38 0.59 0.69 RG 2 w 824 445 m 893 379 l S
+0.38 0.59 0.69 RG 2 w 824 445 m 762 316 l S
+0.38 0.59 0.69 RG 2 w 893 379 m 865 258 l S
+0.38 0.59 0.69 RG 2 w 762 316 m 865 258 l S
+0.38 0.59 0.69 RG 2 w 762 316 m 718 195 l S
+0.38 0.59 0.69 RG 2 w 865 258 m 836 136 l S
+0.38 0.59 0.69 RG 2 w 865 258 m 913 175 l S
+0.38 0.59 0.69 RG 2 w 718 195 m 836 136 l S
+0.38 0.59 0.69 RG 2 w 836 136 m 913 175 l S
+0.38 0.59 0.69 RG 2 w 836 136 m 773 72 l S
+0.82 0.62 0.23 rg 700 406 24 24 re f
+0.27 0.55 0.49 rg 816 437 16 16 re f
+0.27 0.55 0.49 rg 885 371 16 16 re f
+0.82 0.62 0.23 rg 750 304 24 24 re f
+0.27 0.55 0.49 rg 857 250 16 16 re f
+0.27 0.55 0.49 rg 710 187 16 16 re f
+0.82 0.62 0.23 rg 824 124 24 24 re f
+0.27 0.55 0.49 rg 905 167 16 16 re f
+0.27 0.55 0.49 rg 765 64 16 16 re f
+0.62 0.79 0.85 rg BT /FB 14 Tf 1 0 0 1 54 458 Tm (UNIVERSIDAD DEL VALLE  /  LI22) Tj ET
+1 1 1 rg BT /FB 40 Tf 1 0 0 1 54 344 Tm (Evaluaci\363n de riesgo) Tj ET
+1 1 1 rg BT /FB 40 Tf 1 0 0 1 54 293 Tm (crediticio) Tj ET
+0.86 0.9 0.93 rg BT /F1 20 Tf 1 0 0 1 54 239 Tm (\301rbol de decisi\363n, GMM y DQN) Tj ET
+0.43 0.58 0.68 RG 1.5 w 54 204 m 518 204 l S
+1 1 1 rg BT /FB 16 Tf 1 0 0 1 54 157 Tm (Rafaela Marta) Tj ET
+0.78 0.84 0.88 rg BT /F1 13 Tf 1 0 0 1 54 125 Tm (Muestra analizada: 5.000 solicitudes) Tj ET
+0.78 0.84 0.88 rg BT /F1 13 Tf 1 0 0 1 54 96 Tm (6 de diciembre de 2026) Tj ET
+0.68 0.76 0.82 rg BT /F1 10 Tf 1 0 0 1 54 27 Tm (Experimento acad\351mico. No usar para decisiones reales de cr\351dito.) Tj ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 960 540] /Resources << /Font << /F1 3 0 R /FB 4 0 R >> >> /Contents 5 0 R >>
+endobj
+7 0 obj
+<< /Length 2046 >>
+stream
+0.97 0.98 0.99 rg 0 0 960 540 re f
+0.11 0.19 0.31 rg 0 531 960 9 re f
+0.27 0.55 0.49 rg BT /FB 12 Tf 1 0 0 1 48 502 Tm (DATOS) Tj ET
+0.11 0.19 0.31 rg BT /FB 28 Tf 1 0 0 1 48 460 Tm (5.000 registros conservan la tasa original) Tj ET
+0.85 0.88 0.9 RG 48 447 864 0 re S
+0.38 0.43 0.48 rg BT /F1 15 Tf 1 0 0 1 48 413 Tm (Muestra estratificada de Default of Credit Card Clients, semilla 20261206.) Tj ET
+0.38 0.43 0.48 rg BT /FB 12 Tf 1 0 0 1 55 366 Tm (FILAS EN LA MUESTRA) Tj ET
+0.22 0.47 0.66 rg BT /FB 32 Tf 1 0 0 1 55 324 Tm (5.000) Tj ET
+0.38 0.43 0.48 rg BT /FB 12 Tf 1 0 0 1 290 366 Tm (COLUMNAS) Tj ET
+0.22 0.47 0.66 rg BT /FB 32 Tf 1 0 0 1 290 324 Tm (25) Tj ET
+0.38 0.43 0.48 rg BT /FB 12 Tf 1 0 0 1 510 366 Tm (PREDICTORES) Tj ET
+0.22 0.47 0.66 rg BT /FB 32 Tf 1 0 0 1 510 324 Tm (23) Tj ET
+0.38 0.43 0.48 rg BT /FB 12 Tf 1 0 0 1 730 366 Tm (INCUMPLIMIENTO) Tj ET
+0.82 0.36 0.25 rg BT /FB 32 Tf 1 0 0 1 730 324 Tm (22,12%) Tj ET
+1 1 1 rg 55 109 395 151 re f
+0.11 0.19 0.31 rg BT /FB 16 Tf 1 0 0 1 77 228 Tm (Composici\363n de predictores) Tj ET
+0.22 0.47 0.66 rg 80 175 225 25 re f
+1 1 1 rg BT /FB 13 Tf 1 0 0 1 91 184 Tm (20 num\351ricos) Tj ET
+0.27 0.55 0.49 rg 80 137 90 25 re f
+1 1 1 rg BT /FB 13 Tf 1 0 0 1 91 146 Tm (3 categ\363ricos) Tj ET
+0.38 0.43 0.48 rg BT /F1 11 Tf 1 0 0 1 80 114 Tm (ID se conserva para rastreo y se excluye del modelo.) Tj ET
+1 1 1 rg 483 109 422 151 re f
+0.11 0.19 0.31 rg BT /FB 16 Tf 1 0 0 1 506 228 Tm (Calidad observada) Tj ET
+0.38 0.43 0.48 rg BT /FB 14 Tf 1 0 0 1 507 189 Tm (Nulos) Tj ET
+0.27 0.55 0.49 rg BT /FB 17 Tf 1 0 0 1 720 186 Tm (0) Tj ET
+0.38 0.43 0.48 rg BT /FB 14 Tf 1 0 0 1 507 154 Tm (IDs repetidos) Tj ET
+0.27 0.55 0.49 rg BT /FB 17 Tf 1 0 0 1 720 151 Tm (0) Tj ET
+0.38 0.43 0.48 rg BT /FB 14 Tf 1 0 0 1 507 119 Tm (Prevalencia original / muestra) Tj ET
+0.22 0.47 0.66 rg BT /FB 17 Tf 1 0 0 1 720 116 Tm (22,12% / 22,12%) Tj ET
+0.38 0.43 0.48 rg BT /F1 9 Tf 1 0 0 1 48 19 Tm (Fuente: Kaggle uciml y ficha UCI, ID 350.) Tj ET
+0.38 0.43 0.48 rg BT /FB 10 Tf 1 0 0 1 906 18 Tm (2) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 960 540] /Resources << /Font << /F1 3 0 R /FB 4 0 R >> >> /Contents 7 0 R >>
+endobj
+9 0 obj
+<< /Length 1950 >>
+stream
+0.97 0.98 0.99 rg 0 0 960 540 re f
+0.11 0.19 0.31 rg 0 531 960 9 re f
+0.27 0.55 0.49 rg BT /FB 12 Tf 1 0 0 1 48 502 Tm (EDA) Tj ET
+0.11 0.19 0.31 rg BT /FB 28 Tf 1 0 0 1 48 460 Tm (Los atrasos recientes se asocian m\341s con el incumplimiento) Tj ET
+0.85 0.88 0.9 RG 48 447 864 0 re S
+0.22 0.47 0.66 rg 86 126.00000000000003 112 249.99999999999997 re f
+0.11 0.19 0.31 rg BT /FB 17 Tf 1 0 0 1 94 382 Tm (3.894) Tj ET
+0.38 0.43 0.48 rg BT /FB 12 Tf 1 0 0 1 82 104 Tm (Sin incumplimiento) Tj ET
+0.82 0.36 0.25 rg 256 126.00000000000001 112 71.00667693888032 re f
+0.11 0.19 0.31 rg BT /FB 17 Tf 1 0 0 1 264 203.007 Tm (1.106) Tj ET
+0.38 0.43 0.48 rg BT /FB 12 Tf 1 0 0 1 252 104 Tm (Incumple) Tj ET
+0.11 0.19 0.31 rg BT /FB 15 Tf 1 0 0 1 492 383 Tm (Correlaci\363n con la etiqueta) Tj ET
+0.13 0.17 0.22 rg BT /FB 13 Tf 1 0 0 1 492 337 Tm (PAY_0) Tj ET
+0.82 0.36 0.25 rg 592 333 84.25461150649788 16 re f
+0.38 0.43 0.48 rg BT /F1 12 Tf 1 0 0 1 857 338 Tm (0.337) Tj ET
+0.13 0.17 0.22 rg BT /FB 13 Tf 1 0 0 1 492 288 Tm (PAY_2) Tj ET
+0.22 0.47 0.66 rg 592 284 70.79434282281134 16 re f
+0.38 0.43 0.48 rg BT /F1 12 Tf 1 0 0 1 857 289 Tm (0.283) Tj ET
+0.13 0.17 0.22 rg BT /FB 13 Tf 1 0 0 1 492 239 Tm (PAY_3) Tj ET
+0.22 0.47 0.66 rg 592 235 61.44888572723968 16 re f
+0.38 0.43 0.48 rg BT /F1 12 Tf 1 0 0 1 857 240 Tm (0.246) Tj ET
+0.13 0.17 0.22 rg BT /FB 13 Tf 1 0 0 1 492 190 Tm (PAY_4) Tj ET
+0.22 0.47 0.66 rg 592 186 55.88395349844169 16 re f
+0.38 0.43 0.48 rg BT /F1 12 Tf 1 0 0 1 857 191 Tm (0.224) Tj ET
+0.13 0.17 0.22 rg BT /FB 13 Tf 1 0 0 1 492 141 Tm (PAY_5) Tj ET
+0.22 0.47 0.66 rg 592 137 53.34587704117596 16 re f
+0.38 0.43 0.48 rg BT /F1 12 Tf 1 0 0 1 857 142 Tm (0.213) Tj ET
+0.38 0.43 0.48 rg BT /F1 12 Tf 1 0 0 1 492 72 Tm (PAY_0 r = 0.337; PAY_2 r = 0.283) Tj ET
+0.38 0.43 0.48 rg BT /F1 9 Tf 1 0 0 1 48 19 Tm (Muestra: 5.000. Correlaci\363n lineal descriptiva, no causal.) Tj ET
+0.38 0.43 0.48 rg BT /FB 10 Tf 1 0 0 1 906 18 Tm (3) Tj ET
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 960 540] /Resources << /Font << /F1 3 0 R /FB 4 0 R >> >> /Contents 9 0 R >>
+endobj
+11 0 obj
+<< /Length 2561 >>
+stream
+0.97 0.98 0.99 rg 0 0 960 540 re f
+0.11 0.19 0.31 rg 0 531 960 9 re f
+0.27 0.55 0.49 rg BT /FB 12 Tf 1 0 0 1 48 502 Tm (SUPERVISADO) Tj ET
+0.11 0.19 0.31 rg BT /FB 28 Tf 1 0 0 1 48 460 Tm (El \341rbol detecta riesgo, pero omite muchos casos) Tj ET
+0.85 0.88 0.9 RG 48 447 864 0 re S
+0.38 0.43 0.48 rg BT /FB 12 Tf 1 0 0 1 58 400 Tm (MODELO) Tj ET
+0.22 0.47 0.66 rg BT /FB 32 Tf 1 0 0 1 58 358 Tm (Entrop\355a, prof. 3) Tj ET
+0.38 0.43 0.48 rg BT /FB 12 Tf 1 0 0 1 58 308 Tm (F1) Tj ET
+0.27 0.55 0.49 rg BT /FB 32 Tf 1 0 0 1 58 266 Tm (0,452) Tj ET
+0.38 0.43 0.48 rg BT /FB 12 Tf 1 0 0 1 282 308 Tm (ROC-AUC) Tj ET
+0.22 0.47 0.66 rg BT /FB 32 Tf 1 0 0 1 282 266 Tm (0,724) Tj ET
+0.38 0.43 0.48 rg BT /FB 12 Tf 1 0 0 1 506 308 Tm (RECALL) Tj ET
+0.82 0.36 0.25 rg BT /FB 32 Tf 1 0 0 1 506 266 Tm (0,348) Tj ET
+0.38 0.43 0.48 rg BT /FB 12 Tf 1 0 0 1 730 308 Tm (ACCURACY) Tj ET
+0.11 0.19 0.31 rg BT /FB 32 Tf 1 0 0 1 730 266 Tm (0,813) Tj ET
+1 1 1 rg 60 78 375 118 re f
+0.11 0.19 0.31 rg BT /FB 16 Tf 1 0 0 1 80 168 Tm (Matriz de confusi\363n) Tj ET
+0.13 0.17 0.22 rg BT /F1 13 Tf 1 0 0 1 82 132 Tm (Verdaderos positivos: 77) Tj ET
+0.82 0.36 0.25 rg BT /FB 13 Tf 1 0 0 1 82 106 Tm (Falsos negativos: 144) Tj ET
+0.13 0.17 0.22 rg BT /F1 13 Tf 1 0 0 1 250 132 Tm (Verdaderos negativos: 736) Tj ET
+0.13 0.17 0.22 rg BT /F1 13 Tf 1 0 0 1 250 106 Tm (Falsos positivos: 43) Tj ET
+0.22 0.47 0.66 rg 530 149 70 71.2987012987013 re f
+0.11 0.19 0.31 rg BT /FB 11 Tf 1 0 0 1 540 229.299 Tm (0.40) Tj ET
+0.38 0.43 0.48 rg BT /F1 11 Tf 1 0 0 1 550 130 Tm (2) Tj ET
+0.22 0.47 0.66 rg 608 148.99999999999997 70 81.29032258064515 re f
+0.11 0.19 0.31 rg BT /FB 11 Tf 1 0 0 1 618 239.29 Tm (0.45) Tj ET
+0.38 0.43 0.48 rg BT /F1 11 Tf 1 0 0 1 628 130 Tm (3) Tj ET
+0.22 0.47 0.66 rg 686 149 70 76.59574468085106 re f
+0.11 0.19 0.31 rg BT /FB 11 Tf 1 0 0 1 696 234.596 Tm (0.43) Tj ET
+0.38 0.43 0.48 rg BT /F1 11 Tf 1 0 0 1 706 130 Tm (4) Tj ET
+0.22 0.47 0.66 rg 764 149.00000000000003 70 78.07228915662651 re f
+0.11 0.19 0.31 rg BT /FB 11 Tf 1 0 0 1 774 236.072 Tm (0.43) Tj ET
+0.38 0.43 0.48 rg BT /F1 11 Tf 1 0 0 1 784 130 Tm (5) Tj ET
+0.22 0.47 0.66 rg 842 148.99999999999997 70 72.22929936305732 re f
+0.11 0.19 0.31 rg BT /FB 11 Tf 1 0 0 1 852 230.229 Tm (0.40) Tj ET
+0.38 0.43 0.48 rg BT /F1 11 Tf 1 0 0 1 862 130 Tm (6) Tj ET
+0.11 0.19 0.31 rg BT /FB 13 Tf 1 0 0 1 530 176 Tm (F1 seg\372n profundidad \(Gini\)) Tj ET
+0.38 0.43 0.48 rg BT /F1 9 Tf 1 0 0 1 48 19 Tm (Prueba: 1.000 solicitudes. Umbral de clase 0,5.) Tj ET
+0.38 0.43 0.48 rg BT /FB 10 Tf 1 0 0 1 906 18 Tm (4) Tj ET
+endstream
+endobj
+12 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 960 540] /Resources << /Font << /F1 3 0 R /FB 4 0 R >> >> /Contents 11 0 R >>
+endobj
+13 0 obj
+<< /Length 2384 >>
+stream
+0.97 0.98 0.99 rg 0 0 960 540 re f
+0.11 0.19 0.31 rg 0 531 960 9 re f
+0.27 0.55 0.49 rg BT /FB 12 Tf 1 0 0 1 48 502 Tm (NO SUPERVISADO) Tj ET
+0.11 0.19 0.31 rg BT /FB 28 Tf 1 0 0 1 48 460 Tm (Seis componentes dan el menor BIC entre los probados) Tj ET
+0.85 0.88 0.9 RG 48 447 864 0 re S
+0.38 0.43 0.48 RG 1 w 80 214 m 606 214 l S
+0.27 0.55 0.49 rg 94 350 12 12 re f
+0.38 0.43 0.48 rg BT /F1 10 Tf 1 0 0 1 73 367 Tm (88.379) Tj ET
+0.38 0.43 0.48 rg BT /FB 12 Tf 1 0 0 1 82 191 Tm (K=2) Tj ET
+0.27 0.55 0.49 RG 4 w 100 356 m 210 297.35804252014395 l S
+0.27 0.55 0.49 rg 204 291.358 12 12 re f
+0.38 0.43 0.48 rg BT /F1 10 Tf 1 0 0 1 183 308.358 Tm (76.001) Tj ET
+0.38 0.43 0.48 rg BT /FB 12 Tf 1 0 0 1 192 191 Tm (K=3) Tj ET
+0.27 0.55 0.49 RG 4 w 210 297.35804252014395 m 320 253.44066387160422 l S
+0.27 0.55 0.49 rg 314 247.441 12 12 re f
+0.38 0.43 0.48 rg BT /F1 10 Tf 1 0 0 1 293 264.441 Tm (66.731) Tj ET
+0.38 0.43 0.48 rg BT /FB 12 Tf 1 0 0 1 302 191 Tm (K=4) Tj ET
+0.27 0.55 0.49 RG 4 w 320 253.44066387160422 m 430 225.8440667394545 l S
+0.27 0.55 0.49 rg 424 219.844 12 12 re f
+0.38 0.43 0.48 rg BT /F1 10 Tf 1 0 0 1 403 236.844 Tm (60.906) Tj ET
+0.38 0.43 0.48 rg BT /FB 12 Tf 1 0 0 1 412 191 Tm (K=5) Tj ET
+0.27 0.55 0.49 RG 4 w 430 225.8440667394545 m 540 216 l S
+0.27 0.55 0.49 rg 534 210 12 12 re f
+0.38 0.43 0.48 rg BT /F1 10 Tf 1 0 0 1 513 227 Tm (58.828) Tj ET
+0.38 0.43 0.48 rg BT /FB 12 Tf 1 0 0 1 522 191 Tm (K=6) Tj ET
+0.38 0.43 0.48 rg BT /FB 14 Tf 1 0 0 1 75 376 Tm (BIC) Tj ET
+0.38 0.43 0.48 rg BT /F1 12 Tf 1 0 0 1 75 154 Tm (Menor es mejor. Sigue bajando al l\355mite K=6.) Tj ET
+1 1 1 rg 650 111 258 284 re f
+0.11 0.19 0.31 rg BT /FB 16 Tf 1 0 0 1 674 360 Tm (Perfiles observados) Tj ET
+0.38 0.43 0.48 rg BT /FB 13 Tf 1 0 0 1 674 309 Tm (Mayor tasa) Tj ET
+0.82 0.36 0.25 rg BT /FB 22 Tf 1 0 0 1 674 275 Tm (55.3%) Tj ET
+0.38 0.43 0.48 rg BT /F1 12 Tf 1 0 0 1 674 259 Tm (N=750; l\355mite medio NT$ 89.867) Tj ET
+0.85 0.88 0.9 RG 1 w 674 237 m 884 237 l S
+0.38 0.43 0.48 rg BT /FB 13 Tf 1 0 0 1 674 203 Tm (Menor tasa) Tj ET
+0.27 0.55 0.49 rg BT /FB 22 Tf 1 0 0 1 674 168 Tm (12.3%) Tj ET
+0.38 0.43 0.48 rg BT /F1 12 Tf 1 0 0 1 674 151 Tm (N=964; l\355mite medio NT$ 274.035) Tj ET
+0.38 0.43 0.48 rg BT /F1 9 Tf 1 0 0 1 48 19 Tm (Etiqueta excluida del ajuste GMM. Se usa despu\351s para perfilar.) Tj ET
+0.38 0.43 0.48 rg BT /FB 10 Tf 1 0 0 1 906 18 Tm (5) Tj ET
+endstream
+endobj
+14 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 960 540] /Resources << /Font << /F1 3 0 R /FB 4 0 R >> >> /Contents 13 0 R >>
+endobj
+15 0 obj
+<< /Length 3936 >>
+stream
+0.97 0.98 0.99 rg 0 0 960 540 re f
+0.11 0.19 0.31 rg 0 531 960 9 re f
+0.27 0.55 0.49 rg BT /FB 12 Tf 1 0 0 1 48 502 Tm (REFUERZO) Tj ET
+0.11 0.19 0.31 rg BT /FB 28 Tf 1 0 0 1 48 460 Tm (La pol\355tica DQN mejora la recompensa en prueba) Tj ET
+0.85 0.88 0.9 RG 48 447 864 0 re S
+0.38 0.43 0.48 RG 1 w 75 216 m 605 216 l S
+0.22 0.47 0.66 RG 2.5 w 84 218 m 105.73913043478261 230.18723994452148 l S
+0.22 0.47 0.66 RG 2.5 w 105.73913043478261 230.18723994452148 m 127.47826086956522 265.14008321775316 l S
+0.22 0.47 0.66 RG 2.5 w 127.47826086956522 265.14008321775316 m 149.2173913043478 281.83217753120664 l S
+0.22 0.47 0.66 RG 2.5 w 149.2173913043478 281.83217753120664 m 170.95652173913044 300.9778085991678 l S
+0.22 0.47 0.66 RG 2.5 w 170.95652173913044 300.9778085991678 m 192.69565217391306 321.6518723994452 l S
+0.22 0.47 0.66 RG 2.5 w 192.69565217391306 321.6518723994452 m 214.43478260869566 322.6976421636616 l S
+0.22 0.47 0.66 RG 2.5 w 214.43478260869566 322.6976421636616 m 236.17391304347825 322.81830790568654 l S
+0.22 0.47 0.66 RG 2.5 w 236.17391304347825 322.81830790568654 m 257.9130434782609 328.16782246879336 l S
+0.22 0.47 0.66 RG 2.5 w 257.9130434782609 328.16782246879336 m 279.6521739130435 325.07073509015254 l S
+0.22 0.47 0.66 RG 2.5 w 279.6521739130435 325.07073509015254 m 301.3913043478261 344.1359223300971 l S
+0.22 0.47 0.66 RG 2.5 w 301.3913043478261 344.1359223300971 m 323.1304347826087 345.4230235783634 l S
+0.22 0.47 0.66 RG 2.5 w 323.1304347826087 345.4230235783634 m 344.8695652173913 352.46185852981966 l S
+0.22 0.47 0.66 RG 2.5 w 344.8695652173913 352.46185852981966 m 366.60869565217394 363 l S
+0.22 0.47 0.66 RG 2.5 w 366.60869565217394 363 m 388.3478260869565 353.50762829403607 l S
+0.22 0.47 0.66 RG 2.5 w 388.3478260869565 353.50762829403607 m 410.0869565217391 349.4049930651872 l S
+0.22 0.47 0.66 RG 2.5 w 410.0869565217391 349.4049930651872 m 431.82608695652175 339.9528432732316 l S
+0.22 0.47 0.66 RG 2.5 w 431.82608695652175 339.9528432732316 m 453.5652173913044 311.6366158113731 l S
+0.22 0.47 0.66 RG 2.5 w 453.5652173913044 311.6366158113731 m 475.304347826087 318.1525658807212 l S
+0.22 0.47 0.66 RG 2.5 w 475.304347826087 318.1525658807212 m 497.04347826086956 310.87239944521497 l S
+0.22 0.47 0.66 RG 2.5 w 497.04347826086956 310.87239944521497 m 518.7826086956522 319.8016643550624 l S
+0.22 0.47 0.66 RG 2.5 w 518.7826086956522 319.8016643550624 m 540.5217391304348 325.03051317614427 l S
+0.22 0.47 0.66 RG 2.5 w 540.5217391304348 325.03051317614427 m 562.2608695652174 334.80443828016644 l S
+0.22 0.47 0.66 RG 2.5 w 562.2608695652174 334.80443828016644 m 584 348.9625520110957 l S
+0.11 0.19 0.31 rg BT /FB 14 Tf 1 0 0 1 76 382 Tm (Retorno medio por bloques de 50 episodios) Tj ET
+0.38 0.43 0.48 rg BT /F1 12 Tf 1 0 0 1 76 172 Tm (-1.0 al inicio) Tj ET
+0.22 0.47 0.66 rg BT /FB 12 Tf 1 0 0 1 386 372 Tm (31.6 en el \372ltimo bloque) Tj ET
+1 1 1 rg 640 97 270 305 re f
+0.11 0.19 0.31 rg BT /FB 16 Tf 1 0 0 1 665 368 Tm (Agente y entorno) Tj ET
+0.13 0.17 0.22 rg BT /F1 13 Tf 1 0 0 1 665 329 Tm (1.200 episodios, 32 casos cada uno) Tj ET
+0.13 0.17 0.22 rg BT /F1 13 Tf 1 0 0 1 665 302 Tm (Red 8-16-3, gamma 0,9) Tj ET
+0.13 0.17 0.22 rg BT /F1 13 Tf 1 0 0 1 665 275 Tm (Acciones: aprobar, rechazar, revisar) Tj ET
+0.85 0.88 0.9 RG 1 w 665 258 m 884 258 l S
+0.11 0.19 0.31 rg BT /FB 13 Tf 1 0 0 1 665 225 Tm (Pol\355tica en 1.000 casos de prueba) Tj ET
+0.13 0.17 0.22 rg BT /F1 12 Tf 1 0 0 1 665 198 Tm (Aprobar 766  \(14.1% mora\)) Tj ET
+0.13 0.17 0.22 rg BT /F1 12 Tf 1 0 0 1 665 173 Tm (Rechazar 131  \(58.8% mora\)) Tj ET
+0.13 0.17 0.22 rg BT /F1 12 Tf 1 0 0 1 665 148 Tm (Revisar 103  \(35.0% mora\)) Tj ET
+0.27 0.55 0.49 rg BT /FB 13 Tf 1 0 0 1 665 115 Tm (Recompensa/solicitud: 0.953) Tj ET
+0.38 0.43 0.48 rg BT /F1 9 Tf 1 0 0 1 48 19 Tm (Recompensas sint\351ticas; no representan d\363lares ni utilidad observada.) Tj ET
+0.38 0.43 0.48 rg BT /FB 10 Tf 1 0 0 1 906 18 Tm (6) Tj ET
+endstream
+endobj
+16 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 960 540] /Resources << /Font << /F1 3 0 R /FB 4 0 R >> >> /Contents 15 0 R >>
+endobj
+17 0 obj
+<< /Length 2190 >>
+stream
+0.97 0.98 0.99 rg 0 0 960 540 re f
+0.11 0.19 0.31 rg 0 531 960 9 re f
+0.27 0.55 0.49 rg BT /FB 12 Tf 1 0 0 1 48 502 Tm (COMPARACI\323N) Tj ET
+0.11 0.19 0.31 rg BT /FB 28 Tf 1 0 0 1 48 460 Tm (Cada m\351todo responde una pregunta distinta) Tj ET
+0.85 0.88 0.9 RG 48 447 864 0 re S
+1 1 1 rg 50 125 252 270 re f
+0.22 0.47 0.66 rg 50 387 252 8 re f
+0.11 0.19 0.31 rg BT /FB 20 Tf 1 0 0 1 70 347 Tm (\301rbol) Tj ET
+0.38 0.43 0.48 rg BT /F1 14 Tf 1 0 0 1 70 310 Tm (\277Qui\351n puede incumplir?) Tj ET
+0.22 0.47 0.66 rg BT /FB 17 Tf 1 0 0 1 70 256 Tm (F1 0,452  /  AUC 0,724) Tj ET
+0.13 0.17 0.22 rg BT /F1 13 Tf 1 0 0 1 70 214 Tm (Recall bajo: 144) Tj ET
+0.13 0.17 0.22 rg BT /F1 13 Tf 1 0 0 1 70 196 Tm (incumplimientos omitidos en) Tj ET
+0.13 0.17 0.22 rg BT /F1 13 Tf 1 0 0 1 70 178 Tm (prueba.) Tj ET
+1 1 1 rg 354 125 252 270 re f
+0.27 0.55 0.49 rg 354 387 252 8 re f
+0.11 0.19 0.31 rg BT /FB 20 Tf 1 0 0 1 374 347 Tm (GMM) Tj ET
+0.38 0.43 0.48 rg BT /F1 14 Tf 1 0 0 1 374 310 Tm (\277Qu\351 perfiles aparecen?) Tj ET
+0.27 0.55 0.49 rg BT /FB 17 Tf 1 0 0 1 374 256 Tm (K=6, menor BIC probado) Tj ET
+0.13 0.17 0.22 rg BT /F1 13 Tf 1 0 0 1 374 214 Tm (BIC baja en K=6; ampliar) Tj ET
+0.13 0.17 0.22 rg BT /F1 13 Tf 1 0 0 1 374 196 Tm (b\372squeda antes de fijar K.) Tj ET
+1 1 1 rg 658 125 252 270 re f
+0.82 0.62 0.23 rg 658 387 252 8 re f
+0.11 0.19 0.31 rg BT /FB 20 Tf 1 0 0 1 678 347 Tm (DQN) Tj ET
+0.38 0.43 0.48 rg BT /F1 14 Tf 1 0 0 1 678 310 Tm (\277Qu\351 acci\363n premia el) Tj ET
+0.38 0.43 0.48 rg BT /F1 14 Tf 1 0 0 1 678 291.1 Tm (simulador?) Tj ET
+0.82 0.62 0.23 rg BT /FB 17 Tf 1 0 0 1 678 256 Tm (0,953 vs -0,073 aleatorio) Tj ET
+0.13 0.17 0.22 rg BT /F1 13 Tf 1 0 0 1 678 214 Tm (Acci\363n guiada por una) Tj ET
+0.13 0.17 0.22 rg BT /F1 13 Tf 1 0 0 1 678 196 Tm (recompensa inventada.) Tj ET
+0.82 0.36 0.25 rg BT /FB 14 Tf 1 0 0 1 52 73 Tm (Limitaci\363n com\372n: Taiw\341n, 2005. No hay ingreso, deuda total ni capacidad de pago directa.) Tj ET
+0.38 0.43 0.48 rg BT /F1 9 Tf 1 0 0 1 48 19 Tm (No comparar como un \372nico ranking: clasificaci\363n, segmentaci\363n y pol\355tica tienen objetivos distintos.) Tj ET
+0.38 0.43 0.48 rg BT /FB 10 Tf 1 0 0 1 906 18 Tm (7) Tj ET
+endstream
+endobj
+18 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 960 540] /Resources << /Font << /F1 3 0 R /FB 4 0 R >> >> /Contents 17 0 R >>
+endobj
+19 0 obj
+<< /Length 3053 >>
+stream
+0.97 0.98 0.99 rg 0 0 960 540 re f
+0.11 0.19 0.31 rg 0 531 960 9 re f
+0.27 0.55 0.49 rg BT /FB 12 Tf 1 0 0 1 48 502 Tm (CIERRE) Tj ET
+0.11 0.19 0.31 rg BT /FB 28 Tf 1 0 0 1 48 460 Tm (Conclusiones y referencias) Tj ET
+0.85 0.88 0.9 RG 48 447 864 0 re S
+0.82 0.62 0.23 rg 57 394 8 8 re f
+0.13 0.17 0.22 rg BT /F1 14 Tf 1 0 0 1 78 392 Tm (El historial PAY_0 y PAY_2 muestra la asociaci\363n lineal m\341s alta) Tj ET
+0.13 0.17 0.22 rg BT /F1 14 Tf 1 0 0 1 78 373 Tm (con incumplimiento.) Tj ET
+0.82 0.62 0.23 rg 57 346 8 8 re f
+0.13 0.17 0.22 rg BT /F1 14 Tf 1 0 0 1 78 344 Tm (El \341rbol necesita un umbral ajustado al costo de errores; no) Tj ET
+0.13 0.17 0.22 rg BT /F1 14 Tf 1 0 0 1 78 325 Tm (usarlo como aprobador autom\341tico.) Tj ET
+0.82 0.62 0.23 rg 57 298 8 8 re f
+0.13 0.17 0.22 rg BT /F1 14 Tf 1 0 0 1 78 296 Tm (GMM describe grupos, no clases verdaderas. K=6 queda abierto a) Tj ET
+0.13 0.17 0.22 rg BT /F1 14 Tf 1 0 0 1 78 277 Tm (validaci\363n adicional.) Tj ET
+0.82 0.62 0.23 rg 57 250 8 8 re f
+0.13 0.17 0.22 rg BT /F1 14 Tf 1 0 0 1 78 248 Tm (El DQN responde al dise\361o de recompensa. Una pol\355tica simulada no) Tj ET
+0.13 0.17 0.22 rg BT /F1 14 Tf 1 0 0 1 78 229 Tm (equivale a una recomendaci\363n real.) Tj ET
+0.82 0.62 0.23 rg 57 202 8 8 re f
+0.13 0.17 0.22 rg BT /F1 14 Tf 1 0 0 1 78 200 Tm (Antes de entregar, confirmar la reserva del dataset con el) Tj ET
+0.13 0.17 0.22 rg BT /F1 14 Tf 1 0 0 1 78 181 Tm (docente.) Tj ET
+0.85 0.88 0.9 RG 1.3 w 535 412 m 535 76 l S
+0.11 0.19 0.31 rg BT /FB 14 Tf 1 0 0 1 568 389 Tm (Referencias APA) Tj ET
+0.13 0.17 0.22 rg BT /F1 11 Tf 1 0 0 1 568 352 Tm (Breiman et al. \(1984\). Classification and regression) Tj ET
+0.13 0.17 0.22 rg BT /F1 11 Tf 1 0 0 1 568 337 Tm (trees. Chapman & Hall/CRC.) Tj ET
+0.13 0.17 0.22 rg BT /F1 11 Tf 1 0 0 1 568 309 Tm (Bishop \(2006\). Pattern recognition and machine) Tj ET
+0.13 0.17 0.22 rg BT /F1 11 Tf 1 0 0 1 568 294 Tm (learning. Springer.) Tj ET
+0.13 0.17 0.22 rg BT /F1 11 Tf 1 0 0 1 568 266 Tm (Sutton & Barto \(2018\). Reinforcement learning: An) Tj ET
+0.13 0.17 0.22 rg BT /F1 11 Tf 1 0 0 1 568 251 Tm (introduction \(2nd ed.\). MIT Press.) Tj ET
+0.13 0.17 0.22 rg BT /F1 11 Tf 1 0 0 1 568 223 Tm (Yeh \(2009\). The comparisons of data mining techniques) Tj ET
+0.13 0.17 0.22 rg BT /F1 11 Tf 1 0 0 1 568 208 Tm (for the predictive accuracy of probability of default) Tj ET
+0.13 0.17 0.22 rg BT /F1 11 Tf 1 0 0 1 568 193 Tm (of credit card clients. Expert Systems with) Tj ET
+0.13 0.17 0.22 rg BT /F1 11 Tf 1 0 0 1 568 178 Tm (Applications, 36\(2\), 2473-2480.) Tj ET
+0.13 0.17 0.22 rg BT /F1 11 Tf 1 0 0 1 568 150 Tm (Kaggle uciml / UCI Machine Learning Repository,) Tj ET
+0.13 0.17 0.22 rg BT /F1 11 Tf 1 0 0 1 568 135 Tm (Default of Credit Card Clients, ID 350.) Tj ET
+0.38 0.43 0.48 rg BT /F1 9 Tf 1 0 0 1 568 82 Tm (CC BY 4.0. Atribuir la ficha UCI y la fuente Kaggle.) Tj ET
+0.38 0.43 0.48 rg BT /F1 9 Tf 1 0 0 1 48 19 Tm (Rafaela Marta  /  Universidad del Valle  /  LI22) Tj ET
+0.38 0.43 0.48 rg BT /FB 10 Tf 1 0 0 1 906 18 Tm (8) Tj ET
+endstream
+endobj
+20 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 960 540] /Resources << /Font << /F1 3 0 R /FB 4 0 R >> >> /Contents 19 0 R >>
+endobj
+xref
+0 21
+0000000000 65535 f 
+0000000025 00000 n 
+0000000074 00000 n 
+0000000179 00000 n 
+0000000276 00000 n 
+0000000378 00000 n 
+0000002078 00000 n 
+0000002214 00000 n 
+0000004311 00000 n 
+0000004447 00000 n 
+0000006448 00000 n 
+0000006585 00000 n 
+0000009198 00000 n 
+0000009336 00000 n 
+0000011772 00000 n 
+0000011910 00000 n 
+0000015898 00000 n 
+0000016036 00000 n 
+0000018278 00000 n 
+0000018416 00000 n 
+0000021521 00000 n 
+trailer
+<< /Size 21 /Root 1 0 R >>
+startxref
+21659
+%%EOF

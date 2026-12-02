@@ -1,0 +1,707 @@
+{
+  "seed": 20261206,
+  "sourceRows": 30000,
+  "sampleRows": 5000,
+  "columns": 25,
+  "categorical": [
+    "SEX",
+    "EDUCATION",
+    "MARRIAGE"
+  ],
+  "numericPredictors": 20,
+  "sourceDefault": {
+    "n": 30000,
+    "defaults": 6636,
+    "nonDefaults": 23364,
+    "rate": 0.2212
+  },
+  "sampleDefault": {
+    "n": 5000,
+    "defaults": 1106,
+    "nonDefaults": 3894,
+    "rate": 0.2212
+  },
+  "split": {
+    "train": 4000,
+    "test": 1000,
+    "trainDefault": {
+      "n": 4000,
+      "defaults": 885,
+      "nonDefaults": 3115,
+      "rate": 0.22125
+    },
+    "testDefault": {
+      "n": 1000,
+      "defaults": 221,
+      "nonDefaults": 779,
+      "rate": 0.221
+    }
+  },
+  "quality": {
+    "missingValues": 0,
+    "duplicateRows": 0,
+    "duplicateIDs": 0,
+    "uniqueIDs": 30000,
+    "invalidTargetValues": false
+  },
+  "descriptive": {
+    "LIMIT_BAL": {
+      "mean": 170358,
+      "sd": 131517.19216893282,
+      "min": 10000,
+      "q1": 50000,
+      "median": 140000,
+      "q3": 240000,
+      "max": 800000
+    },
+    "AGE": {
+      "mean": 35.5964,
+      "sd": 9.154578474184367,
+      "min": 21,
+      "q1": 28,
+      "median": 34,
+      "q3": 41,
+      "max": 75
+    },
+    "BILL_AMT1": {
+      "mean": 50504.6396,
+      "sd": 72512.56651853186,
+      "min": -15308,
+      "q1": 3295,
+      "median": 21699,
+      "q3": 67094,
+      "max": 626648
+    },
+    "PAY_AMT1": {
+      "mean": 5790.7808,
+      "sd": 16424.709179232097,
+      "min": 0,
+      "q1": 1000,
+      "median": 2100,
+      "q3": 5100,
+      "max": 493358
+    },
+    "PAY_0": {
+      "mean": -0.0286,
+      "sd": 1.1247142036980038,
+      "min": -2,
+      "q1": -1,
+      "median": 0,
+      "q3": 0,
+      "max": 8
+    },
+    "PAY_2": {
+      "mean": -0.1508,
+      "sd": 1.2026883885695536,
+      "min": -2,
+      "q1": -1,
+      "median": 0,
+      "q3": 0,
+      "max": 7
+    }
+  },
+  "categoricalSummary": {
+    "SEX": [
+      {
+        "value": 1,
+        "count": 1974,
+        "defaultRate": 0.24164133738601823
+      },
+      {
+        "value": 2,
+        "count": 3026,
+        "defaultRate": 0.20786516853932585
+      }
+    ],
+    "EDUCATION": [
+      {
+        "value": 1,
+        "count": 1745,
+        "defaultRate": 0.17936962750716332
+      },
+      {
+        "value": 2,
+        "count": 2328,
+        "defaultRate": 0.24140893470790378
+      },
+      {
+        "value": 3,
+        "count": 842,
+        "defaultRate": 0.2589073634204275
+      },
+      {
+        "value": 4,
+        "count": 25,
+        "defaultRate": 0.12
+      },
+      {
+        "value": 5,
+        "count": 49,
+        "defaultRate": 0.12244897959183673
+      },
+      {
+        "value": 6,
+        "count": 11,
+        "defaultRate": 0.36363636363636365
+      }
+    ],
+    "MARRIAGE": [
+      {
+        "value": 0,
+        "count": 11,
+        "defaultRate": 0.09090909090909091
+      },
+      {
+        "value": 1,
+        "count": 2280,
+        "defaultRate": 0.23596491228070177
+      },
+      {
+        "value": 2,
+        "count": 2659,
+        "defaultRate": 0.20684467845054533
+      },
+      {
+        "value": 3,
+        "count": 50,
+        "defaultRate": 0.34
+      }
+    ]
+  },
+  "targetCorrelations": [
+    {
+      "feature": "PAY_0",
+      "correlation": 0.3370184460259915
+    },
+    {
+      "feature": "PAY_2",
+      "correlation": 0.28317737129124537
+    },
+    {
+      "feature": "PAY_3",
+      "correlation": 0.24579554290895872
+    },
+    {
+      "feature": "PAY_4",
+      "correlation": 0.22353581399376676
+    },
+    {
+      "feature": "PAY_5",
+      "correlation": 0.21338350816470383
+    },
+    {
+      "feature": "PAY_6",
+      "correlation": 0.18659470435926095
+    },
+    {
+      "feature": "LIMIT_BAL",
+      "correlation": -0.15232952759384552
+    },
+    {
+      "feature": "PAY_AMT1",
+      "correlation": -0.06229514531993875
+    },
+    {
+      "feature": "BILL_AMT1",
+      "correlation": 0.01055856527374359
+    },
+    {
+      "feature": "AGE",
+      "correlation": 0.005388998012276608
+    }
+  ],
+  "treeGrid": [
+    {
+      "criterion": "gini",
+      "depth": 2,
+      "metrics": {
+        "tp": 61,
+        "fp": 26,
+        "fn": 160,
+        "tn": 753,
+        "accuracy": 0.814,
+        "precision": 0.7011494252873564,
+        "recall": 0.27601809954751133,
+        "f1": 0.3961038961038961,
+        "roc_auc": 0.6844748168843917
+      },
+      "leaves": 4
+    },
+    {
+      "criterion": "gini",
+      "depth": 3,
+      "metrics": {
+        "tp": 77,
+        "fp": 43,
+        "fn": 144,
+        "tn": 736,
+        "accuracy": 0.813,
+        "precision": 0.6416666666666667,
+        "recall": 0.34841628959276016,
+        "f1": 0.45161290322580644,
+        "roc_auc": 0.7074477663090515
+      },
+      "leaves": 7
+    },
+    {
+      "criterion": "gini",
+      "depth": 4,
+      "metrics": {
+        "tp": 70,
+        "fp": 38,
+        "fn": 151,
+        "tn": 741,
+        "accuracy": 0.811,
+        "precision": 0.6481481481481481,
+        "recall": 0.3167420814479638,
+        "f1": 0.42553191489361697,
+        "roc_auc": 0.7330955686313234
+      },
+      "leaves": 13
+    },
+    {
+      "criterion": "gini",
+      "depth": 5,
+      "metrics": {
+        "tp": 72,
+        "fp": 39,
+        "fn": 149,
+        "tn": 740,
+        "accuracy": 0.812,
+        "precision": 0.6486486486486487,
+        "recall": 0.3257918552036199,
+        "f1": 0.4337349397590362,
+        "roc_auc": 0.7357036228137942
+      },
+      "leaves": 20
+    },
+    {
+      "criterion": "gini",
+      "depth": 6,
+      "metrics": {
+        "tp": 63,
+        "fp": 30,
+        "fn": 158,
+        "tn": 749,
+        "accuracy": 0.812,
+        "precision": 0.6774193548387096,
+        "recall": 0.2850678733031674,
+        "f1": 0.4012738853503185,
+        "roc_auc": 0.7432141218292393
+      },
+      "leaves": 29
+    },
+    {
+      "criterion": "entropy",
+      "depth": 2,
+      "metrics": {
+        "tp": 61,
+        "fp": 26,
+        "fn": 160,
+        "tn": 753,
+        "accuracy": 0.814,
+        "precision": 0.7011494252873564,
+        "recall": 0.27601809954751133,
+        "f1": 0.3961038961038961,
+        "roc_auc": 0.6844748168843917
+      },
+      "leaves": 4
+    },
+    {
+      "criterion": "entropy",
+      "depth": 3,
+      "metrics": {
+        "tp": 77,
+        "fp": 43,
+        "fn": 144,
+        "tn": 736,
+        "accuracy": 0.813,
+        "precision": 0.6416666666666667,
+        "recall": 0.34841628959276016,
+        "f1": 0.45161290322580644,
+        "roc_auc": 0.7236159596651932
+      },
+      "leaves": 7
+    },
+    {
+      "criterion": "entropy",
+      "depth": 4,
+      "metrics": {
+        "tp": 60,
+        "fp": 32,
+        "fn": 161,
+        "tn": 747,
+        "accuracy": 0.807,
+        "precision": 0.6521739130434783,
+        "recall": 0.27149321266968324,
+        "f1": 0.38338658146964855,
+        "roc_auc": 0.7266538490581381
+      },
+      "leaves": 13
+    },
+    {
+      "criterion": "entropy",
+      "depth": 5,
+      "metrics": {
+        "tp": 72,
+        "fp": 39,
+        "fn": 149,
+        "tn": 740,
+        "accuracy": 0.812,
+        "precision": 0.6486486486486487,
+        "recall": 0.3257918552036199,
+        "f1": 0.4337349397590362,
+        "roc_auc": 0.7415151110310817
+      },
+      "leaves": 21
+    },
+    {
+      "criterion": "entropy",
+      "depth": 6,
+      "metrics": {
+        "tp": 63,
+        "fp": 33,
+        "fn": 158,
+        "tn": 746,
+        "accuracy": 0.809,
+        "precision": 0.65625,
+        "recall": 0.2850678733031674,
+        "f1": 0.39747634069400634,
+        "roc_auc": 0.7450351128898286
+      },
+      "leaves": 32
+    }
+  ],
+  "bestTree": {
+    "criterion": "entropy",
+    "depth": 3,
+    "metrics": {
+      "tp": 77,
+      "fp": 43,
+      "fn": 144,
+      "tn": 736,
+      "accuracy": 0.813,
+      "precision": 0.6416666666666667,
+      "recall": 0.34841628959276016,
+      "f1": 0.45161290322580644,
+      "roc_auc": 0.7236159596651932
+    },
+    "leaves": 7
+  },
+  "treeLeaves": 7,
+  "topTreeFeatures": [
+    {
+      "feature": "PAY_0",
+      "splits": 1
+    },
+    {
+      "feature": "PAY_2",
+      "splits": 1
+    },
+    {
+      "feature": "BILL_AMT1",
+      "splits": 1
+    },
+    {
+      "feature": "BILL_AMT2",
+      "splits": 1
+    },
+    {
+      "feature": "PAY_AMT4",
+      "splits": 1
+    },
+    {
+      "feature": "PAY_AMT6",
+      "splits": 1
+    }
+  ],
+  "gmm": [
+    {
+      "k": 2,
+      "bic": 88378.52927685528,
+      "ll": -44048.73095076927,
+      "iterations": 22,
+      "weights": [
+        0.2382730210230824,
+        0.7617269789809145
+      ]
+    },
+    {
+      "k": 3,
+      "bic": 76000.66730088726,
+      "ll": -37787.403820658226,
+      "iterations": 35,
+      "weights": [
+        0.44872385440558027,
+        0.2576548808145367,
+        0.2936212647858834
+      ]
+    },
+    {
+      "k": 4,
+      "bic": 66730.79851377044,
+      "ll": -33080.07328497277,
+      "iterations": 63,
+      "weights": [
+        0.3287262730119189,
+        0.27856924138694306,
+        0.35355402549180187,
+        0.03915046011733466
+      ]
+    },
+    {
+      "k": 5,
+      "bic": 60905.84169125164,
+      "ll": -30095.198731586337,
+      "iterations": 80,
+      "weights": [
+        0.044905646047462444,
+        0.3130591550817669,
+        0.17555270251098876,
+        0.1910909518875486,
+        0.27539154448223196
+      ]
+    },
+    {
+      "k": 6,
+      "bic": 58828.00349110219,
+      "ll": -28983.883489384574,
+      "iterations": 59,
+      "weights": [
+        0.15300194798273295,
+        0.19318184037479966,
+        0.2862976750090954,
+        0.27075142522706686,
+        0.02955422059806415,
+        0.06721289082023914
+      ]
+    }
+  ],
+  "chosenGmm": {
+    "k": 6,
+    "bic": 58828.00349110219,
+    "iterations": 59,
+    "clusterProfiles": [
+      {
+        "cluster": 0,
+        "size": 750,
+        "share": 0.15,
+        "defaultRate": 0.5533333333333333,
+        "meanLimit": 89866.66666666667,
+        "meanAge": 35.321333333333335,
+        "meanPay0": 1.404,
+        "meanMembershipProbability": 0.9868317456181757
+      },
+      {
+        "cluster": 1,
+        "size": 964,
+        "share": 0.1928,
+        "defaultRate": 0.12344398340248963,
+        "meanLimit": 274035.26970954356,
+        "meanAge": 36.016597510373444,
+        "meanPay0": -0.13278008298755187,
+        "meanMembershipProbability": 0.9205259126127677
+      },
+      {
+        "cluster": 2,
+        "size": 1462,
+        "share": 0.2924,
+        "defaultRate": 0.13679890560875513,
+        "meanLimit": 225273.5978112175,
+        "meanAge": 36.21819425444596,
+        "meanPay0": -0.7906976744186046,
+        "meanMembershipProbability": 0.9383358972966014
+      },
+      {
+        "cluster": 3,
+        "size": 1370,
+        "share": 0.274,
+        "defaultRate": 0.1635036496350365,
+        "meanLimit": 82817.51824817518,
+        "meanAge": 34.61167883211679,
+        "meanPay0": 0.07372262773722628,
+        "meanMembershipProbability": 0.918728960980203
+      },
+      {
+        "cluster": 4,
+        "size": 147,
+        "share": 0.0294,
+        "defaultRate": 0.35374149659863946,
+        "meanLimit": 212585.03401360544,
+        "meanAge": 35.54421768707483,
+        "meanPay0": -0.14285714285714285,
+        "meanMembershipProbability": 0.9999635908189677
+      },
+      {
+        "cluster": 5,
+        "size": 307,
+        "share": 0.0614,
+        "defaultRate": 0.3127035830618892,
+        "meanLimit": 150358.30618892508,
+        "meanAge": 36.4071661237785,
+        "meanPay0": 0.026058631921824105,
+        "meanMembershipProbability": 0.9257217199683262
+      }
+    ],
+    "probSummary": {
+      "meanMax": 0.9378415526487018,
+      "hardCount": 207,
+      "softCount": 499
+    },
+    "features": [
+      "log_LIMIT_BAL",
+      "log_mean_abs_bill",
+      "log_mean_payment",
+      "mean_payment_delay",
+      "months_delayed",
+      "bill_volatility",
+      "credit_utilization",
+      "payment_to_bill"
+    ]
+  },
+  "dqn": {
+    "episodes": 1200,
+    "horizon": 32,
+    "epsilonEnd": 0.05,
+    "rewardCurve": [
+      {
+        "episode": 1,
+        "mean": -0.97
+      },
+      {
+        "episode": 51,
+        "mean": 2.06
+      },
+      {
+        "episode": 101,
+        "mean": 10.75
+      },
+      {
+        "episode": 151,
+        "mean": 14.9
+      },
+      {
+        "episode": 201,
+        "mean": 19.66
+      },
+      {
+        "episode": 251,
+        "mean": 24.8
+      },
+      {
+        "episode": 301,
+        "mean": 25.06
+      },
+      {
+        "episode": 351,
+        "mean": 25.09
+      },
+      {
+        "episode": 401,
+        "mean": 26.42
+      },
+      {
+        "episode": 451,
+        "mean": 25.65
+      },
+      {
+        "episode": 501,
+        "mean": 30.39
+      },
+      {
+        "episode": 551,
+        "mean": 30.71
+      },
+      {
+        "episode": 601,
+        "mean": 32.46
+      },
+      {
+        "episode": 651,
+        "mean": 35.08
+      },
+      {
+        "episode": 701,
+        "mean": 32.72
+      },
+      {
+        "episode": 751,
+        "mean": 31.7
+      },
+      {
+        "episode": 801,
+        "mean": 29.35
+      },
+      {
+        "episode": 851,
+        "mean": 22.31
+      },
+      {
+        "episode": 901,
+        "mean": 23.93
+      },
+      {
+        "episode": 951,
+        "mean": 22.12
+      },
+      {
+        "episode": 1001,
+        "mean": 24.34
+      },
+      {
+        "episode": 1051,
+        "mean": 25.64
+      },
+      {
+        "episode": 1101,
+        "mean": 28.07
+      },
+      {
+        "episode": 1151,
+        "mean": 31.59
+      }
+    ],
+    "policy": {
+      "actions": [
+        766,
+        131,
+        103
+      ],
+      "defaultRateByAction": [
+        0.1409921671018277,
+        0.5877862595419847,
+        0.34951456310679613
+      ],
+      "meanRewardPerRequest": 0.953,
+      "totalReward": 953
+    },
+    "randomPolicy": {
+      "actions": [
+        305,
+        367,
+        328
+      ],
+      "defaultRateByAction": [
+        0.18360655737704917,
+        0.23433242506811988,
+        0.24085365853658536
+      ],
+      "meanRewardPerRequest": -0.0725,
+      "totalReward": -72.5
+    },
+    "rewardDefinition": {
+      "approve": {
+        "default": -10,
+        "nonDefault": 3
+      },
+      "reject": {
+        "default": 2,
+        "nonDefault": -2
+      },
+      "review": {
+        "default": -1.5,
+        "nonDefault": 1
+      }
+    }
+  }
+}
