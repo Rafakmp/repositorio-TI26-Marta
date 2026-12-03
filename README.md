@@ -1,6 +1,7 @@
 # Evaluación de riesgo crediticio
 
-Proyecto LI22 de Machine Learning, escenario asignado a **Rafaela Marta**. Implementa un árbol de decisión, Gaussian Mixture Models (GMM) y un entorno simulado con Deep Q-Network (DQN).
+Proyecto LI22 de Machine Learning **Rafaela Marta**. 
+Implementa un árbol de decisión, Gaussian Mixture Models (GMM) y un entorno simulado con Deep Q-Network (DQN).
 
 ## Dataset
 
@@ -57,6 +58,10 @@ jupyter lab
 ```
 
 Ejecuta en orden `01_EDA.ipynb` a `06_model_comparison.ipynb`. Los notebooks vuelven a generar los gráficos y resultados de cada enfoque. La implementación de scikit-learn/NumPy puede dar pequeñas diferencias frente al script Node por el generador aleatorio y los optimizadores.
+
+### Google Colab
+
+Abre `notebooks/Colab_riesgo_crediticio.ipynb`, pulsa **Entorno de ejecución → Ejecutar todo** y sube el CSV o ZIP cuando se solicite.
 
 ### Reconstruir el Word
 
