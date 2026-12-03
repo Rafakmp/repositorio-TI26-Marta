@@ -7,6 +7,9 @@ const md=s=>({cell_type:'markdown',metadata:{},source:s.split('\n').map((x,i,a)=
 const py=s=>({cell_type:'code',execution_count:null,metadata:{},outputs:[],source:s.split('\n').map((x,i,a)=>x+(i<a.length-1?'\n':''))});
 const cells=[
 md(`# Evaluación de riesgo crediticio\n\nNotebook integrado para ejecutar en Google Colab. Sigue el flujo de la práctica: análisis exploratorio, preprocesamiento, árbol de decisión, GMM y DQN simulado.\n\n**Datos necesarios:** sube el archivo UCI_Credit_Card.csv o UCI_Credit_Card.csv.zip cuando el notebook lo solicite. No requiere token de Kaggle.`),
+md('## PreparaciÃ³n del entorno\n\nEjecuta esta celda primero. Instala las bibliotecas usadas por el anÃ¡lisis si no estÃ¡n disponibles en la sesiÃ³n de Colab.'),
+py(`# Instala las dependencias que necesita el anÃ¡lisis en Colab.
+%pip install -q numpy pandas matplotlib seaborn scikit-learn`),
 py(`import io, zipfile, warnings, random
 from pathlib import Path
 
