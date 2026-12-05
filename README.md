@@ -1,7 +1,11 @@
 # Evaluación de riesgo crediticio
 
-Proyecto LI22 de Machine Learning **Rafaela Marta**. 
-Implementa un árbol de decisión, Gaussian Mixture Models (GMM) y un entorno simulado con Deep Q-Network (DQN).
+
+
+Proyecto LI22 de Machine Learning
+**Rafaela Marta**
+
+
 
 ## Dataset
 
